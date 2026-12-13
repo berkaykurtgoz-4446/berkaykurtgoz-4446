@@ -8,7 +8,7 @@ Computer Engineering student focused on **Java, Python, C, Data Structures, and 
 
 ### 🔭 Currently Working On
 
-- **Personal Budget & Expense Tracking System (Java — Team Lead, 2-Person Team):** Leading the architecture and development of a personal finance management application in Java, built around data structures, OOP principles, and clean modular design.
+- **Personal Budget & Expense Tracking System (Java — Team Lead, 2-Person Team):** Leading a 2-person team on a personal finance management application in Java, built around data structures, OOP principles, and clean modular design.
 - **Frontend Fundamentals:** Actively learning and **HTML5** to bridge my backend/desktop development skills with modern web interfaces.
 
 ---
